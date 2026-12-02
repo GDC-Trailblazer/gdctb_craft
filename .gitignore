@@ -150,6 +150,9 @@ docs/whatsnew/latest_changelog.txt
 gdctb_craft/_version.py
 htmlcov/
 
+
+#mac
+
 # General
 .DS_Store
 .AppleDouble
@@ -177,3 +180,7 @@ Icon
 Network Trash Folder
 Temporary Items
 .apdisk
+
+_version.py
+.vscode/launch.json
+.vscode/settings.json

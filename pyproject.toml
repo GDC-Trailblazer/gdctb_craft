@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=45",
+requires = ["setuptools>=77.0.0",
             "setuptools_scm[toml]>=6.2",
             "wheel"]
 build-backend = 'setuptools.build_meta'
@@ -10,12 +10,12 @@ description = "A Python package to process and analyze data from the GDCTB craft
 readme = "README.rst"
 dynamic = ["version"]
 authors = [{name = "Andrew Robbertz", email="andrew.l.robbertz@nasa.gov"}]
-license = {file = "LICENSE.rst"}
+license = "Apache-2.0"
+license-files = ["LICENSE.rst"]
 requires-python = ">=3.12"
 keywords = ["nasa mission", "space weather"]
 classifiers = [
     "Development Status :: 3 - Alpha",
-    "License :: OSI Approved :: Apache 2.0",
     "Natural Language :: English",
     "Operating System :: OS Independent",
     "Programming Language :: Python",
@@ -53,8 +53,8 @@ style = ['ruff']
 [tool.setuptools.package-data]
 "gdctb_craft.data" = ["**"]
 
-[tool.setuptools]
-packages = ["gdctb_craft"]
+[tool.setuptools.packages.find]
+include = ["gdctb_craft**"]
 
 [tool.setuptools_scm]
 write_to = "gdctb_craft/_version.py"

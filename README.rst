@@ -8,9 +8,10 @@ Overview
     :stub-columns: 1
 
     * - docs
-      - |docs|
+      - |docs| |readthedocs|
     * - build status
-      - |testing| |codestyle|
+      - |testing| |codestyle| |coverage|
+
 .. |docs| image:: https://github.com/GDC-Trailblazer/gdctb_craft/actions/workflows/docs.yml/badge.svg
     :target: https://github.com/GDC-Trailblazer/gdctb_craft/actions/workflows/docs.yml
     :alt: Documentation Build Status
@@ -19,9 +20,16 @@ Overview
     :target: https://github.com/GDC-Trailblazer/gdctb_craft/actions/workflows/testing.yml
     :alt: Build Status
 
+.. |coverage| image:: https://codecov.io/gh/GDC-Trailblazer/gdctb_craft/branch/main/graph/badge.svg?token=PSEF942JD2 
+    :target: https://codecov.io/gh/GDC-Trailblazer/gdctb_craft
+
 .. |codestyle| image:: https://github.com/GDC-Trailblazer/gdctb_craft/actions/workflows/codestyle.yml/badge.svg
     :target: https://github.com/GDC-Trailblazer/gdctb_craft/actions/workflows/codestyle.yml
     :alt: Codestyle and linting using flake8
+
+.. |readthedocs| image:: https://readthedocs.org/projects/gdctb-craft/badge/?version=latest
+    :target: https://gdctb-craft.readthedocs.io/en/latest/?badge=latest
+    :alt: Documentation Status
 
 .. end-badges
 
